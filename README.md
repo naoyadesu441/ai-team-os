@@ -1,5 +1,8 @@
 # AI Team OS
 
+**[@mugiwara_naoya](https://x.com/mugiwara_naoya)**  
+X: [mugiwara_marketer_naoya (@mugiwara_naoya)](https://x.com/mugiwara_naoya)
+
 A personal multi-agent operating system I actually run every day: **Grok Bot as chief of staff**, a home server that routes work, and specialized agents for code, review, video, and social — all inside subscriptions I already pay for, with **no added API bills**.
 
 > 日本語の要約: Discord と Grok Bot（秘書）を統括に、自宅の HP Pavilion Aero 上の Hermes / n8n が仕事を振り分け、Codex・Claude Code・Antigravity が作業と検証を行い、Muse が Instagram / Threads を担う。音声はローカルクローン、動画は Remotion。既存のサブスクの範囲で、追加費用ゼロで回している。
@@ -12,7 +15,7 @@ This repository is a **description of the live system**, not a dump of private s
 
 ```mermaid
 flowchart TB
-  U[Me] --> GB[Grok Bot 秘書 / Chief of Staff]
+  U["@mugiwara_naoya"] --> GB[Grok Bot 秘書 / Chief of Staff]
   U --> DC[Discord]
   DC --> GB
   GB --> HN[Hermes + n8n on HP Pavilion Aero<br/>always-on home server, via Tailscale]
@@ -98,7 +101,8 @@ With that capacity, the next work I already intend to do is:
 
 ## Related public work
 
-- [Daily AI news research → source-checked Japanese briefs → YouTube scripts](https://github.com/naoyadesu441/-) — a two-stage pipeline designed for zero incremental API cost, with a primary-source-only publishing rule.
+- [Daily AI news research → source-checked Japanese briefs → scripts](https://github.com/naoyadesu441/-) — a two-stage pipeline designed for zero incremental API cost, with a primary-source-only publishing rule.
+- [Buzz script generator](https://github.com/naoyadesu441/buzz-script-generator) — a static Cloudflare Pages app that generates Threads and Instagram post ideas with a bring-your-own Gemini API key.
 - [cf-pages-starter](https://github.com/naoyadesu441/cf-pages-starter) — a Next.js template for Cloudflare Pages (direct upload).
 
 ---
